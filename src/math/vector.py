@@ -14,7 +14,7 @@ def magnitude(vector: Vector | list[float])-> float:
 
 def dot_product(a: Vector, b: Vector)-> float:
     """Dot product between two vectors"""
-    if len(a) != len(b):
+    if len(a.points) != len(b.points):
         print("[ERROR] Vector must be the same dimension")
     return sum(x * y for x,y in zip(a.points, b.points))
     
@@ -27,7 +27,7 @@ def cross_product(a: Vector, b: Vector)-> float | Vector:
         x1,y1 = p1
         x2,y2 = p2
         product =  (x1 * y2) - (y1 * x2)
-    if len(p1) == len(p2) == 3:
+    elif len(p1) == len(p2) == 3:
         x1, y1, z1 = p1
         x2, y2, z2 = p2
         pts = [(y1 * z2) - (z1 * y2), (z1 * x2) - (x1 * z2), (x1 * y2) - (y1 * x2)]
