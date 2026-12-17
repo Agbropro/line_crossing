@@ -2,6 +2,6 @@
 lines:
   cam_A:
     line_A:
-      A: [320.0, 100.0]
-      B: [320.0, 380.0]
+      A: [0.0, 0.0]
+      B: [0.0, 10]
       anchor: "A" # "A" -> vector is A->B | "B" -> vector is B->A

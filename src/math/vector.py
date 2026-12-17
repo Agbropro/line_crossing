@@ -35,3 +35,9 @@ def cross_product(a: Vector, b: Vector)-> float | Vector:
     else:
         print("[ERRROR] Vectors must both be 2D or both be 3D.")
     return product
+
+def unpack_coords(coords:list[float])->tuple[float,float]:
+    x = coords[0]
+    y = coords[1]
+    
+    return x,y
